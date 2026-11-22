@@ -124,7 +124,9 @@ PRODUCT_PACKAGES += \
 # DAC
 PRODUCT_PACKAGES += \
     QuadDACPanel \
-    vendor.lge.hardware.audio.dac.control@2.0-service.proprietary
+    vendor.lge.hardware.dac-service
+
+$(call soong_config_set_bool,lge_dac,proprietary_audio_module,true)
 
 # Display
 PRODUCT_PACKAGES += \
